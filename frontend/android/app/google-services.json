@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "480022612790",
+    "project_id": "sahara-e9de4",
+    "storage_bucket": "sahara-e9de4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480022612790:android:69ecb96a4ba499c6b20197",
+        "android_client_info": {
+          "package_name": "com.example.ai_assistant_frontend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARY8G_mjvNzwUrYYyZF03ADl6kHR-5GGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:480022612790:android:a96b7d8b38065347b20197",
+        "android_client_info": {
+          "package_name": "com.example.sahara"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARY8G_mjvNzwUrYYyZF03ADl6kHR-5GGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

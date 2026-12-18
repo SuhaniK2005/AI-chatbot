@@ -1,0 +1,32 @@
+name: ai_assistant_frontend
+description: SAHARA - Accessible AI assistant for seniors (Splash, Welcome, OTP).
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.6.0
+  google_fonts: ^6.2.1
+  intl: any
+  firebase_core: ^4.15.0
+  firebase_auth: ^6.7.0
+  flutter_markdown_plus: ^1.0.12
+  flutter_tts: ^4.2.0
+  speech_to_text: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/images/
